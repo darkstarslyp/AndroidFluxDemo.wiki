@@ -13,4 +13,4 @@
 4、结构和数据流
    AndroidFlux主要包括四个部分 ：Action、Dispatcher、Store、ActionCreator
    
-5、详细介绍移步：[AndroidFlux]('http://androidflux.github.io/docs/overview.html')
+5、详细介绍移步：[AndroidFlux](http://androidflux.github.io/docs/overview.html)
